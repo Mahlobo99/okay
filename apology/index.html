@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+
+<style>
+
+body{
+    background-color: rgb(248,158,158);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.login-box{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    width:300px;
+    text-align:center;
+}
+
+h4{
+    color:darkred;
+    font-style:italic;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:10px;
+    border:1px solid #ccc;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    border-radius:10px;
+    border:none;
+    background-color:darkred;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background-color:#c48f9b;
+}
+
+.error{
+    color:red;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h4>Enter your name to pass🥺</h4>
+
+<form onsubmit="return checkPin()">
+
+<input type="text"
+id="password"
+placeholder="Enter password"
+required>
+
+<button type="submit">Submit</button>
+
+<p class="error" id="errorMsg"></p>
+
+</form>
+
+</div>
+
+<script>
+
+function checkPin(){
+
+var correctPassword = "Itumeleng";
+var userPin = document.getElementById("password").value;
+
+if(userPin === correctPassword){
+    window.location.href = "two.html";
+}
+else{
+    document.getElementById("errorMsg").innerText = "Opps wrong PIN Mami💔 Try Again.";
+}
+
+return false;
+
+}
+
+</script>
+
+</body>
+</html>
